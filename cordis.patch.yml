@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-global-cooperation
+      name: dsh-global-cooperation
+      config: {}
